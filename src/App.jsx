@@ -5,7 +5,7 @@ import RSVP from "./RSVP";
    WEDDING SETTINGS
    ===================================================== */
 
-const WEDDING_DATE = "2026-10-30T19:30:00+01:00";
+const WEDDING_DATE = "2026-10-30T20:00:00+01:00";
 
 const COUPLE = {
   bride: "Yousra ",
@@ -14,7 +14,7 @@ const COUPLE = {
 
 const WEDDING = {
   date: "30 October 2026",
-  time: "19:30",
+  time: "20:00",
   venue: "Salle des fêtes préstige",
   location: "Corso, Boumerdes",
   mapsUrl: "https://maps.app.goo.gl/pbWMtQbnVVdC1xmp9",
